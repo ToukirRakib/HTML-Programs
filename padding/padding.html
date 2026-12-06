@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>Padding Demo</title>
+    <style>
+        /* ১. প্যাডিং ছাড়া সাধারণ বক্স */
+        .box-without-padding {
+            border: 2px solid red;
+            background-color: #ffe6e6;
+            width: 300px;
+            margin-bottom: 20px; /* নিচের বক্স থেকে দূরত্ব রাখার জন্য */
+        }
+
+        /* ২. প্যাডিং দেওয়া বক্স */
+        .box-with-padding {
+            border: 2px solid green;
+            background-color: #e6ffe6;
+            width: 300px;
+            padding: 25px; /* চারদিকে ২৫ পিক্সেল ফাঁকা জায়গা তৈরি করবে */
+        }
+
+        /* ৩. বাটনে প্যাডিংয়ের ব্যবহার */
+        .my-button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 12px 24px; /* উপরে-নিচে 12px এবং ডানে-বামে 24px */
+            margin-top: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- প্যাডিং ছাড়া বক্স -->
+    <div class="box-without-padding">
+        এই বক্সে কোনো padding দেওয়া নেই। দেখুন লেখাটি বর্ডারের সাথে একদম লেগে আছে।
+    </div>
+
+    <!-- প্যাডিং সহ বক্স -->
+    <div class="box-with-padding">
+        এই বক্সে 25px padding দেওয়া হয়েছে। দেখুন বর্ডার থেকে লেখাটি ভেতরে সরে এসেছে এবং দেখতে সুন্দর লাগছে।
+    </div>
+
+    <!-- বাটন উদাহরণ -->
+    <button class="my-button">প্যাডিং দেওয়া বাটন</button>
+
+</body>
+</html>
