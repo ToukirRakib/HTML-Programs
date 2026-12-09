@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let n1 = Number(prompt("Enter 1st Number"));
+        let n2 = Number(prompt("Enter 2nd Number"));
+        let n3 = Number(prompt("Enter 3nd Number"));
+
+        let maxNumber = 0;
+
+        if( n1 > n2 && n1 > n3){
+            maxNumber = n1;
+        }
+        else if( n2 > n1 && n2 > n3){
+            maxNumber = n2;
+        }
+        else{
+             maxNumber = n3;
+        }
+        document.write("Maximum Number is "+ maxNumber);
+    </script>
+</body>
+</html>
