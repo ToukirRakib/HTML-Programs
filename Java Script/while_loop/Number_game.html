@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number_game</title>
+</head>
+<body>
+    <script>
+        let guessNumber = parseInt(Math.random()*10);
+
+        let chance = 1;
+        let flag = true;
+
+        while( chance <= 3)
+            {
+                let userInput = Number(prompt("Enter The Number"));
+
+                if( guessNumber=userInput)
+                {
+                    document.write("Congratulation, You win. <br>");
+                    break;
+                }
+                chance++;
+            }
+            if(flag)
+            {
+                document.write("You lose the game! better luck next time <br>");
+                document.write("The guess Nb was "+ guessNumber);
+            }
+    </script>
+    
+</body>
+</html>
